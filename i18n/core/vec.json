@@ -1,0 +1,16 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"globalcssjs-extensionname": "CSS/JS globałe",
+	"globalcssjs-desc": "Permete de cargar CSS e JavaScript de na wiki sentrałe par tute łe wiki cołegàe",
+	"globalcssjs-custom-css-js": "CSS/JavaScript condivixo par tute łe wiki ([https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Extension:GlobalCssJs pì informasion]):",
+	"globalcssjs-warning-js": "Tuto el JavaScript xontà a sta pàjina el vegnarà caregà su tute łe wiki indove che ti ga un account (varda ła [https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Extension:GlobalCssJs documentasion]).",
+	"globalcssjs-warning-css": "Tuto el CSS xontà a sta pàjina el vegnarà caregà su tute łe wiki indove che ti ga un account (varda ła [https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Extension:GlobalCssJs documentasion]).",
+	"globalcssjs-custom-js": "JavaScript personałixà",
+	"globalcssjs-custom-css": "CSS personałixà",
+	"globalcssjs-delete-css": "Scansełasion de ła pàjina CSS su richiesta de l'{{GENDER:$1|utensa}} par via de l'inplementasion de [https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Extension:GlobalCssJs Help:Extension:GlobalCssJs]",
+	"globalcssjs-delete-js": "Scansełasion de ła pàjina JavaScript su richiesta de l'{{GENDER:$1|utensa}} par via de l'inplementasion de [https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Extension:GlobalCssJs Help:Extension:GlobalCssJs]"
+}
