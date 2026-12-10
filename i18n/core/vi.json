@@ -4,11 +4,13 @@
 			"Hide on Rosé",
 			"Minh Nguyen",
 			"Quenhitran",
-			"Tryvix1509"
+			"Tryvix1509",
+			"Nvdtn19",
+			"Veritas Sapientiae"
 		]
 	},
 	"globalcssjs-extensionname": "CSS/JS toàn cục",
-	"globalcssjs-desc": "Cho phép mọi wiki liên kết tải CSS và JavaScript từ một wiki trung ương",
+	"globalcssjs-desc": "Cho phép nạp CSS và JavaScript trên wiki tập trung cho tất cả các wiki liên kết",
 	"globalcssjs-custom-css-js": "CSS/JavaScript chung cho mọi wiki ([[:mw:Special:MyLanguage/Help:Extension:GlobalCssJs|thêm thông tin]]):",
 	"globalcssjs-warning-js": "Mọi kịch bản JavaScript được thêm vào trang này sẽ được tải trên tất cả các wiki nơi bạn có tài khoản (xem [[mw:Special:MyLanguage/Help:Extension:GlobalCssJs|tài liệu]]).",
 	"globalcssjs-warning-css": "Mọi mã CSS được thêm vào trang này sẽ được tải trên tất cả các wiki nơi bạn có tài khoản (xem [[mw:Special:MyLanguage/Help:Extension:GlobalCssJs|tài liệu]]).",
