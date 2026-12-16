@@ -1,21 +1,6 @@
 {
 	"root": true,
 	"extends": [
-		"wikimedia/client",
-		"wikimedia/jquery",
-		"wikimedia/mediawiki"
-	],
-	"globals": {
-		"ve": true,
-		"VisualEditorSupportCheck": false,
-		"unicodeJS": false,
-		"RangeFix": false,
-		"Papa": false
-	},
-	"rules": {
-		"no-jquery/no-hide": "error",
-		"no-jquery/no-show": "error",
-		"no-jquery/no-toggle": "error",
-		"max-len": "off"
-	}
+		"wikimedia/server"
+	]
 }
