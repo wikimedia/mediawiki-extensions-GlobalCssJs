@@ -3,11 +3,16 @@
 		"authors": [
 			"Bináris",
 			"Dorgan",
-			"Tacsipacsi"
+			"Tacsipacsi",
+			"Dj"
 		]
 	},
 	"globalcssjs-desc": "Lehetővé teszi egy központi wikiben tárolt CSS és JavaScript használatát az összes kapcsolt wikin",
-	"globalcssjs-custom-css-js": "Megosztott CSS/JS az összes wiki számára ([[:mw:Special:MyLanguage/Help:Extension:GlobalCssJs|további információk]]):",
+	"globalcssjs-custom-css-js": "Megosztott CSS/JS az összes wiki számára ([https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Extension:GlobalCssJs további információk]):",
+	"globalcssjs-warning-js": "Az ehhez a laphoz hozzáadott JavaScript minden olyan wikin betöltődik, ahol rendelkezel felhasználói fiókkal (lásd a [https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Extension:GlobalCssJs dokumentációt]).",
+	"globalcssjs-warning-css": "Az ehhez a laphoz hozzáadott CSS minden olyan wikin betöltődik, ahol rendelkezel felhasználói fiókkal (lásd a [https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Extension:GlobalCssJs dokumentációt]).",
 	"globalcssjs-custom-js": "saját JS",
-	"globalcssjs-custom-css": "saját CSS"
+	"globalcssjs-custom-css": "saját CSS",
+	"globalcssjs-delete-css": "A CSS-lap törlése {{GENDER:$1|a felhasználó}} kérésére a [https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Extension:GlobalCssJs GlobalCssJs kiterjesztés] bevezetése miatt",
+	"globalcssjs-delete-js": "A JavaScript-lap törlése {{GENDER:$1|a felhasználó}} kérésére a [https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Extension:GlobalCssJs GlobalCssJs kiterjesztés] bevezetése miatt"
 }
