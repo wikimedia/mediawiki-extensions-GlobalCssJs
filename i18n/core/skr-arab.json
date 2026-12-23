@@ -1,9 +1,17 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"globalcssjs-extensionname": "عالمی CSS/JS",
+	"globalcssjs-desc": "مرکزی وکی تے CSS اتے JavaScript کوں سارے جڑے وکیاں کیتے لوڈ کرݨ دی اجازت ݙیندے",
+	"globalcssjs-custom-css-js": "سارے وکیاں کیتے سانجھا CSS/JavaScript ([https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Extension:GlobalCssJs ٻئی معلومات]):",
+	"globalcssjs-warning-js": "ایں صفحے تے شامل کیتی کوئی وی JavaScript انہاں سارے وکیاں تے لوڈ تھیسی جتھاں تہاڈا کھاتہ ہے ([https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Extension:GlobalCssJs GlobalCssJs دستاویز] ݙیکھو)۔",
+	"globalcssjs-warning-css": "ایں صفحے تے شامل کیتی کوئی وی CSS انہاں سارے وکیاں تے لوڈ تھیسی جتھاں تہاڈا کھاتہ ہے ([https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Extension:GlobalCssJs GlobalCssJs دستاویز] ݙیکھو)۔",
 	"globalcssjs-custom-js": "کسٹم جاوا سکرپٹ",
-	"globalcssjs-custom-css": "کسٹم سی ایس ایس"
+	"globalcssjs-custom-css": "کسٹم سی ایس ایس",
+	"globalcssjs-delete-css": "[https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Extension:GlobalCssJs Help:Extension:GlobalCssJs] دی تعیناتی دی وجہ توں {{GENDER:$1|ورتݨ آلے}} دی درخواست تے CSS صفحہ حذف کریندا پیا ہے",
+	"globalcssjs-delete-js": "[https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Extension:GlobalCssJs Help:Extension:GlobalCssJs] دی تعیناتی دی وجہ توں {{GENDER:$1|ورتݨ آلے}} دی درخواست تے JavaScript صفحہ حذف کریندا پیا ہے"
 }
